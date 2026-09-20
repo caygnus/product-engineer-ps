@@ -1,0 +1,191 @@
+[
+  {
+    "id": "query-001",
+    "query": "where do I live",
+    "limit": 5,
+    "expectedInclude": ["mem-002"],
+    "expectedExclude": ["mem-001"]
+  },
+  {
+    "id": "query-002",
+    "query": "favorite language Dart",
+    "limit": 5,
+    "expectedInclude": ["mem-004"],
+    "expectedExclude": ["mem-003"]
+  },
+  {
+    "id": "query-003",
+    "query": "where do I work",
+    "limit": 5,
+    "expectedInclude": ["mem-006"],
+    "expectedExclude": ["mem-005"]
+  },
+  {
+    "id": "query-004",
+    "query": "favorite drink tea",
+    "limit": 5,
+    "expectedInclude": ["mem-008"],
+    "expectedExclude": ["mem-007"]
+  },
+  {
+    "id": "query-005",
+    "query": "which phone do I use",
+    "limit": 5,
+    "expectedInclude": ["mem-010"],
+    "expectedExclude": ["mem-009"]
+  },
+  {
+    "id": "query-006",
+    "query": "favorite editor VS Code",
+    "limit": 5,
+    "expectedInclude": ["mem-012"],
+    "expectedExclude": ["mem-011"]
+  },
+  {
+    "id": "query-007",
+    "query": "favorite food pizza",
+    "limit": 5,
+    "expectedInclude": ["mem-013"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-008",
+    "query": "favorite color blue",
+    "limit": 5,
+    "expectedInclude": ["mem-014"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-009",
+    "query": "framework flutter",
+    "limit": 5,
+    "expectedInclude": ["mem-015"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-010",
+    "query": "database firestore",
+    "limit": 5,
+    "expectedInclude": ["mem-016"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-011",
+    "query": "backend node js",
+    "limit": 5,
+    "expectedInclude": ["mem-017"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-012",
+    "query": "music rock",
+    "limit": 5,
+    "expectedInclude": ["mem-018"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-013",
+    "query": "preferred os windows",
+    "limit": 5,
+    "expectedInclude": ["mem-019"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-014",
+    "query": "favorite sport cricket",
+    "limit": 5,
+    "expectedInclude": ["mem-020"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-015",
+    "query": "learning typescript",
+    "limit": 5,
+    "expectedInclude": ["mem-021"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-016",
+    "query": "preferred browser chrome",
+    "limit": 5,
+    "expectedInclude": ["mem-022"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-017",
+    "query": "favorite season winter",
+    "limit": 5,
+    "expectedInclude": ["mem-023"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-018",
+    "query": "favorite pet dog",
+    "limit": 5,
+    "expectedInclude": ["mem-024"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-019",
+    "query": "preferred transport train",
+    "limit": 5,
+    "expectedInclude": ["mem-025"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-020",
+    "query": "which laptop do I use",
+    "limit": 5,
+    "expectedInclude": ["mem-026"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-021",
+    "query": "favorite movie genre science fiction",
+    "limit": 5,
+    "expectedInclude": ["mem-028"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-022",
+    "query": "preferred cloud firebase",
+    "limit": 5,
+    "expectedInclude": ["mem-029"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-023",
+    "query": "favorite subject computer science",
+    "limit": 5,
+    "expectedInclude": ["mem-030"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-024",
+    "query": "current city",
+    "limit": 5,
+    "expectedInclude": ["mem-031", "mem-032"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-025",
+    "query": "preferred workspace",
+    "limit": 5,
+    "expectedInclude": ["mem-033", "mem-034"],
+    "expectedExclude": []
+  },
+  {
+    "id": "query-026",
+    "query": "old hobby gaming",
+    "limit": 5,
+    "expectedInclude": [],
+    "expectedExclude": ["mem-035"]
+  },
+  {
+    "id": "query-027",
+    "query": "preferred api style rest",
+    "limit": 5,
+    "expectedInclude": ["mem-036"],
+    "expectedExclude": []
+  }
+]

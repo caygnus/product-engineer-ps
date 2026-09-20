@@ -1,0 +1,826 @@
+[
+  {
+    "memoryId": "mem-001",
+    "userId": "fixture-user",
+    "fact": { "subject": "user", "predicate": "lives_in", "value": "Pune" },
+    "normalizedContent": "user lives in pune",
+    "source": {
+      "type": "fixture",
+      "messageId": null,
+      "conversationId": null,
+      "fixtureId": "fixture-001",
+      "text": "I live in Pune."
+    },
+    "category": "location",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "superseded",
+      "supersedesId": null,
+      "supersededById": "mem-002",
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-002",
+    "userId": "fixture-user",
+    "fact": { "subject": "user", "predicate": "lives_in", "value": "Mumbai" },
+    "normalizedContent": "user lives in mumbai",
+    "source": {
+      "type": "fixture",
+      "messageId": null,
+      "conversationId": null,
+      "fixtureId": "fixture-002",
+      "text": "I moved to Mumbai."
+    },
+    "category": "location",
+    "importance": "high",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": "mem-001",
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-003",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "favorite_language",
+      "value": "Java"
+    },
+    "normalizedContent": "user favorite language java",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-003",
+      "text": "Java is my favorite language."
+    },
+    "category": "technology",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "superseded",
+      "supersedesId": null,
+      "supersededById": "mem-004",
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-004",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "favorite_language",
+      "value": "Dart"
+    },
+    "normalizedContent": "user favorite language dart",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-004",
+      "text": "Dart is now my favorite language."
+    },
+    "category": "technology",
+    "importance": "high",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": "mem-003",
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-005",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "works_at",
+      "value": "Alpha Labs"
+    },
+    "normalizedContent": "user works at alpha labs",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-005",
+      "text": "I work at Alpha Labs."
+    },
+    "category": "work",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "superseded",
+      "supersedesId": null,
+      "supersededById": "mem-006",
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-006",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "works_at",
+      "value": "Beta Systems"
+    },
+    "normalizedContent": "user works at beta systems",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-006",
+      "text": "I joined Beta Systems."
+    },
+    "category": "work",
+    "importance": "high",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": "mem-005",
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-007",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "favorite_drink",
+      "value": "Coffee"
+    },
+    "normalizedContent": "user favorite drink coffee",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-007",
+      "text": "Coffee is my favorite drink."
+    },
+    "category": "preference",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "superseded",
+      "supersedesId": null,
+      "supersededById": "mem-008",
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-008",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "favorite_drink",
+      "value": "Tea"
+    },
+    "normalizedContent": "user favorite drink tea",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-008",
+      "text": "Tea is my favorite drink now."
+    },
+    "category": "preference",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": "mem-007",
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-009",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "uses_phone",
+      "value": "Phone A"
+    },
+    "normalizedContent": "user uses phone phone a",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-009",
+      "text": "I use Phone A."
+    },
+    "category": "device",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "superseded",
+      "supersedesId": null,
+      "supersededById": "mem-010",
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-010",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "uses_phone",
+      "value": "Phone B"
+    },
+    "normalizedContent": "user uses phone phone b",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-010",
+      "text": "I replaced it with Phone B."
+    },
+    "category": "device",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": "mem-009",
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-011",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "favorite_editor",
+      "value": "Atom"
+    },
+    "normalizedContent": "user favorite editor atom",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-011",
+      "text": "My favorite editor is Atom."
+    },
+    "category": "technology",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "superseded",
+      "supersedesId": null,
+      "supersededById": "mem-012",
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-012",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "favorite_editor",
+      "value": "VS Code"
+    },
+    "normalizedContent": "user favorite editor vs code",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-012",
+      "text": "VS Code is my favorite editor now."
+    },
+    "category": "technology",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": "mem-011",
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-013",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "favorite_food",
+      "value": "Pizza"
+    },
+    "normalizedContent": "user favorite food pizza",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-013",
+      "text": "Pizza is my favorite food."
+    },
+    "category": "preference",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-014",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "favorite_color",
+      "value": "Blue"
+    },
+    "normalizedContent": "user favorite color blue",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-014",
+      "text": "Blue is my favorite color."
+    },
+    "category": "preference",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-015",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "uses_framework",
+      "value": "Flutter"
+    },
+    "normalizedContent": "user uses framework flutter",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-015",
+      "text": "I use Flutter."
+    },
+    "category": "technology",
+    "importance": "high",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-016",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "uses_database",
+      "value": "Firestore"
+    },
+    "normalizedContent": "user uses database firestore",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-016",
+      "text": "I use Firestore."
+    },
+    "category": "technology",
+    "importance": "high",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-017",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "uses_backend",
+      "value": "Node.js"
+    },
+    "normalizedContent": "user uses backend node js",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-017",
+      "text": "I use Node.js for backend development."
+    },
+    "category": "technology",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-018",
+    "userId": "fixture-user",
+    "fact": { "subject": "user", "predicate": "likes_music", "value": "Rock" },
+    "normalizedContent": "user likes music rock",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-018",
+      "text": "I like rock music."
+    },
+    "category": "preference",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-019",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "preferred_os",
+      "value": "Windows"
+    },
+    "normalizedContent": "user preferred os windows",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-019",
+      "text": "I prefer Windows."
+    },
+    "category": "technology",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-020",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "favorite_sport",
+      "value": "Cricket"
+    },
+    "normalizedContent": "user favorite sport cricket",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-020",
+      "text": "Cricket is my favorite sport."
+    },
+    "category": "preference",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-021",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "learning",
+      "value": "TypeScript"
+    },
+    "normalizedContent": "user learning typescript",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-021",
+      "text": "I am learning TypeScript."
+    },
+    "category": "education",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-022",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "preferred_browser",
+      "value": "Chrome"
+    },
+    "normalizedContent": "user preferred browser chrome",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-022",
+      "text": "I prefer Chrome."
+    },
+    "category": "technology",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-023",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "favorite_season",
+      "value": "Winter"
+    },
+    "normalizedContent": "user favorite season winter",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-023",
+      "text": "Winter is my favorite season."
+    },
+    "category": "preference",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-024",
+    "userId": "fixture-user",
+    "fact": { "subject": "user", "predicate": "favorite_pet", "value": "Dog" },
+    "normalizedContent": "user favorite pet dog",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-024",
+      "text": "Dogs are my favorite pets."
+    },
+    "category": "preference",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-025",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "preferred_transport",
+      "value": "Train"
+    },
+    "normalizedContent": "user preferred transport train",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-025",
+      "text": "I prefer travelling by train."
+    },
+    "category": "preference",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-026",
+    "userId": "fixture-user",
+    "fact": { "subject": "user", "predicate": "uses_laptop", "value": "HP" },
+    "normalizedContent": "user uses laptop hp",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-026",
+      "text": "I use an HP laptop."
+    },
+    "category": "device",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-027",
+    "userId": "fixture-user",
+    "fact": { "subject": "user", "predicate": "works_from", "value": "Home" },
+    "normalizedContent": "user works from home",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-027",
+      "text": "I work from home."
+    },
+    "category": "work",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-028",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "favorite_movie_genre",
+      "value": "Science Fiction"
+    },
+    "normalizedContent": "user favorite movie genre science fiction",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-028",
+      "text": "Science fiction is my favorite movie genre."
+    },
+    "category": "preference",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-029",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "preferred_cloud",
+      "value": "Firebase"
+    },
+    "normalizedContent": "user preferred cloud firebase",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-029",
+      "text": "I prefer Firebase."
+    },
+    "category": "technology",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-030",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "favorite_subject",
+      "value": "Computer Science"
+    },
+    "normalizedContent": "user favorite subject computer science",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-030",
+      "text": "Computer Science is my favorite subject."
+    },
+    "category": "education",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  },
+  {
+    "memoryId": "mem-031",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "current_city",
+      "value": "Delhi"
+    },
+    "normalizedContent": "user current city delhi",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-031",
+      "text": "I may currently be in Delhi."
+    },
+    "category": "location",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    },
+    "conflict": {
+      "status": "possible_conflict",
+      "policy": "preserve_both_until_explicit_correction",
+      "conflictingMemoryIds": ["mem-032"]
+    }
+  },
+  {
+    "memoryId": "mem-032",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "current_city",
+      "value": "Bangalore"
+    },
+    "normalizedContent": "user current city bangalore",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-032",
+      "text": "I might currently be in Bangalore."
+    },
+    "category": "location",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    },
+    "conflict": {
+      "status": "possible_conflict",
+      "policy": "preserve_both_until_explicit_correction",
+      "conflictingMemoryIds": ["mem-031"]
+    }
+  },
+  {
+    "memoryId": "mem-033",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "preferred_workspace",
+      "value": "Office"
+    },
+    "normalizedContent": "user preferred workspace office",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-033",
+      "text": "I might prefer working from the office."
+    },
+    "category": "work",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    },
+    "conflict": {
+      "status": "possible_conflict",
+      "policy": "preserve_both_until_explicit_correction",
+      "conflictingMemoryIds": ["mem-034"]
+    }
+  },
+  {
+    "memoryId": "mem-034",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "preferred_workspace",
+      "value": "Home"
+    },
+    "normalizedContent": "user preferred workspace home",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-034",
+      "text": "I might prefer working from home."
+    },
+    "category": "work",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    },
+    "conflict": {
+      "status": "possible_conflict",
+      "policy": "preserve_both_until_explicit_correction",
+      "conflictingMemoryIds": ["mem-033"]
+    }
+  },
+  {
+    "memoryId": "mem-035",
+    "userId": "fixture-user",
+    "fact": { "subject": "user", "predicate": "old_hobby", "value": "Gaming" },
+    "normalizedContent": "user old hobby gaming",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-035",
+      "text": "I used to spend time gaming."
+    },
+    "category": "preference",
+    "importance": "low",
+    "lifecycle": {
+      "state": "deleted",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": "2026-01-01T00:00:00.000Z"
+    }
+  },
+  {
+    "memoryId": "mem-036",
+    "userId": "fixture-user",
+    "fact": {
+      "subject": "user",
+      "predicate": "preferred_api_style",
+      "value": "REST"
+    },
+    "normalizedContent": "user preferred api style rest",
+    "source": {
+      "type": "fixture",
+      "fixtureId": "fixture-036",
+      "text": "I prefer REST APIs."
+    },
+    "category": "technology",
+    "importance": "normal",
+    "lifecycle": {
+      "state": "active",
+      "supersedesId": null,
+      "supersededById": null,
+      "deletedAt": null
+    }
+  }
+]

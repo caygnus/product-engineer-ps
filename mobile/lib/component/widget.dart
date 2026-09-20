@@ -138,18 +138,29 @@ Widget customTextField(
       validator: validator,
       keyboardType: keyboardType,
       textInputAction: TextInputAction.next,
-      style: const TextStyle(color: black, fontSize: 14, fontFamily: "Outfit"),
+
+      // Typed text
+      style: const TextStyle(
+        color: black,
+        fontSize: 14,
+        fontWeight: FontWeight.w500,
+        fontFamily: "Outfit",
+      ),
+
       decoration: InputDecoration(
         filled: true,
         fillColor: surface,
         contentPadding: const EdgeInsets.symmetric(horizontal: 12),
         hintText: txt,
+
+        // Hint text like Subject, Predicate, Value
         hintStyle: TextStyle(
-          color: textMuted,
+          color: textSecondary,
           fontSize: txtsz,
-          fontWeight: FontWeight.w300,
+          fontWeight: FontWeight.w500,
           fontFamily: "Outfit",
         ),
+
         prefixIcon: prefixText != null
             ? Padding(
                 padding: const EdgeInsets.only(left: 12, top: 2.5),
@@ -161,23 +172,29 @@ Widget customTextField(
                 ),
               )
             : null,
+
         prefixIconConstraints: const BoxConstraints(minWidth: 0, minHeight: 0),
+
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(10),
           borderSide: const BorderSide(width: 1, color: border),
         ),
+
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(10),
           borderSide: const BorderSide(width: 1, color: border),
         ),
+
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(10),
           borderSide: const BorderSide(width: 1.5, color: primaryBlue),
         ),
+
         errorBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(10),
           borderSide: const BorderSide(width: 1, color: error),
         ),
+
         focusedErrorBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(10),
           borderSide: const BorderSide(width: 1.5, color: error),

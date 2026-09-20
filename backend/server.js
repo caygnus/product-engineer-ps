@@ -5,6 +5,10 @@ const cors = require("cors");
 
 const { db } = require("./src/service");
 
+const userRoutes = require("./src/users/router");
+const memoryRoutes = require("./src/memories/router");
+const conversationRoutes = require("./src/conversations/router");
+
 const app = express();
 
 const PORT = process.env.PORT || 5000;
@@ -41,6 +45,10 @@ app.get("/firestore-test", async (req, res) => {
     });
   }
 });
+
+app.use("/api/users", userRoutes);
+app.use("/api/memories", memoryRoutes);
+app.use("/api/conversations", conversationRoutes);
 
 app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);
