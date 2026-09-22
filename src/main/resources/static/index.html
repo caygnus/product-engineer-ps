@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resumable Realtime Conversation</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Resumable Conversation</h1>
+      <div class="badges" aria-label="Session status">
+        <div class="badge">
+          <span class="badge-label">Connection</span>
+          <span id="connectionState" class="badge-value state-disconnected">DISCONNECTED</span>
+        </div>
+        <div class="badge">
+          <span class="badge-label">Conversation</span>
+          <span id="conversationId" class="badge-value mono">—</span>
+        </div>
+        <div class="badge">
+          <span class="badge-label">Run</span>
+          <span id="runId" class="badge-value mono">—</span>
+        </div>
+        <div class="badge">
+          <span class="badge-label">Cursor</span>
+          <span id="lastCursor" class="badge-value mono">0</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="chat" id="chat" aria-live="polite"></main>
+
+    <footer class="composer">
+      <label class="field grow">
+        <span>Message</span>
+        <textarea id="messageInput" rows="2" placeholder="Type a message…"></textarea>
+      </label>
+
+      <label class="field fail-field">
+        <span>
+          <input type="checkbox" id="failEnabled" />
+          Fail after N events
+        </span>
+        <input type="number" id="failAfter" min="1" value="5" disabled />
+      </label>
+
+      <div class="actions">
+        <button type="button" id="sendBtn" class="primary">Send Message</button>
+        <button type="button" id="interruptBtn" disabled>Simulate Interruption</button>
+        <button type="button" id="reconnectBtn" disabled>Reconnect</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
